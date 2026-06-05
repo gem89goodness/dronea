@@ -1,0 +1,730 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #383938;
+     color: #ffffff;
+     font-family: 'Inter', sans-serif;
+}
+h1 , h2 , h3 {
+     font-family: 'Poppins', sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+header .logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header .logo img {
+       width: 100px;
+       height: 100px;
+}
+header nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+header nav ul li{
+    margin: 10px;
+    padding: 0 20px;
+    list-style: none;
+}
+header nav ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+header nav ul .active{
+    color: #29c4db;
+    border-bottom: 2px solid #29c4db;
+}
+.hero{
+    background-image: url("image2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    color: #ffffff;
+}
+.hero-content{
+    padding: 20px;
+    margin: 20px;
+}
+.hero-content h1 , p{
+    padding: 5px 0;
+    margin: 5px 20px;
+}
+.hero-content h1{
+    font-size: 4.5rem;
+}
+.hero-content p{
+    font-size: 2rem;
+}
+.hero-content button{
+    border: none;
+    color: #fff;
+    background-color: #29c4db;
+    display: flex;
+    flex-direction: row;
+    padding:15px 30px;
+    margin: 20px;
+    border-radius: 15px;
+}
+.hero-content button:hover{
+    background-color: transparent;
+    border: #29c4db 1px solid;
+}
+.hero-content .button-hero > button:last-child{
+    background-color: transparent;
+    border: #29c4db 1px solid;
+}
+.hero-content .button-hero > button:last-child:hover{
+    background-color: #29c4db;
+    border: #ffffff 1px solid;
+}
+.features{
+    margin: 0;
+    background-color: #cfcccc;
+    color: #fff;
+    height: 80vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.features .card{
+    background-color: #2e2e2e;
+    padding: 20px;
+    margin:40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+    border: #0e0e0e 3px solid;
+    box-shadow: rgba(17, 16, 16, 0.769);
+}
+.features> .card:nth-child(1){
+    background-image: url("4kcamera.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.features> .card:nth-child(2){
+    background-image: url("long-distance.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}.features> .card:nth-child(3){
+    background-image: url("gpsdron.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.dronef{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.fcard-box{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+}
+.fcard{
+    padding: 20px;
+    margin: 30px;
+}
+.dronef img{
+    width: 300px;
+    height: auto;
+    border: #fff 1px;
+    border-radius: 20px;
+}
+.why-us{
+    color:black;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    margin: 40px;
+    height: 90vh;
+    background-color: #fff;
+    width: auto;
+    border-radius: 20px;
+}
+.why-us img{
+    width: 500px;
+    height: auto;
+    border: #ffffff;
+    border-radius: 20px;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+/*        Drone page        */
+.collection{
+    padding: 50px;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 2rem;
+}
+.collection img{
+    width: 400px;
+    height: auto;
+    border: #fff 3px  solid;
+    box-shadow: 0 4px 8px rgb(14, 14, 14);
+    border-radius: 50px;
+}
+.cattt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #cfcccc;
+    color: #0e0e0e;
+}
+.cattt img{
+    width: 300px;
+    height: auto;
+    border: #fff 1px;
+    border-radius: 20px;
+}
+.drone-grid{
+    padding: 20px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:50px
+}
+.grid-card{
+    padding: 10px;
+    margin:5px;
+    background-color: #222;
+    color: #fff;
+    border-radius:20px;
+}
+.grid-card img{
+    width: 370px;
+    height: auto;
+    border-radius: 5px;
+}
+.grid-card h2, p, h3, button{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+.grid-card button{
+    background-color: #0e1efc;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 12px;
+    border: none;
+    margin: 20px 0;
+}
+.grid-card button:hover{
+    background-color: transparent;
+    border: #0e1efc 1px solid;
+}
+/*    About us page */
+.our-story{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap:20px;
+    justify-items: center;
+    align-items: center;
+    padding: 20px ;
+    background-color: #da7801;
+}
+.our-story img{
+    width: 400px;
+    height: auto;
+    border-radius: 40px;
+    margin: 50px;
+    padding: 15px ;
+}
+.mission{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap:20px;
+    justify-items: center;
+    align-items: center;
+    padding: 50px;
+}
+.vision{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap:20px;
+    justify-items: center;
+    align-items: center;
+    padding: 20px;
+    background-color: grey;
+}
+.vision img{
+    width: 400px;
+    height: auto;
+    border-radius: 50px;
+    margin: 50px;
+    padding: 15px ;
+}
+.mission img{
+    width: 400px;
+    height: auto;
+    border-radius: 20px;
+}
+/* GENERAL SECTION */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #666;
+}
+
+/* TEAM SECTION */
+
+.team {
+    padding: 100px 10%;
+}
+
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.team-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+}
+
+.team-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.team-card h3 {
+    margin-top: 20px;
+}
+
+.team-card span {
+    display: block;
+    color: #0077ff;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.team-card p {
+    padding: 0 20px 25px;
+    color: #555;
+}
+
+/* TIMELINE SECTION */
+
+.timeline {
+    padding: 100px 10%;
+    background: #f8f9fb;
+    color: #0e0e0e;
+}
+
+.timeline-container {
+    max-width: 800px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline-container::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: #0077ff;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.timeline-dot {
+    width: 18px;
+    height: 18px;
+    background: #0077ff;
+    border-radius: 50%;
+    margin-top: 5px;
+    z-index: 2;
+}
+
+.timeline-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    flex: 1;
+}
+
+
+.timeline-content h3 {
+    color: #0077ff;
+    margin-bottom: 10px;
+}
+.footer {
+
+    color: #fff;
+    padding-top: 60px;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+/* CONTACT SECTION */
+
+.contact {
+    padding: 100px 10%;
+}
+
+.contact-header {
+    text-align: center;
+    align-items: center;
+    justify-items: center;
+    margin-bottom: 60px;
+    height: 100vh;
+}
+
+.contact-header h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.contact-header p {
+    color: #666;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* CONTAINER */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+}
+
+/* CONTACT INFO */
+
+.contact-info {
+    background: #0d1117;
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.contact-info h2 {
+    margin-bottom: 30px;
+}
+
+.info-box {
+    margin-bottom: 25px;
+}
+
+.info-box h3 {
+    color: #00c3ff;
+    margin-bottom: 8px;
+}
+
+/* FORM */
+
+.contact-form {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #00c3ff;
+}
+
+.contact-form button {
+    background: #00c3ff;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    transform: translateY(-3px);
+}
+
+
+.footer-section h2,
+.footer-section h3 {
+    margin-bottom: 20px;
+}
+
+.footer-section p {
+    line-height: 1.8;
+    color: #b8b8b8;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 12px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: #b8b8b8;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #00c3ff;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #222;
+    margin-top: 40px;
+    padding: 20px;
+    color: #999;
+}
+/* RESPONSIVE */
+
+/* ==========================
+   TABLET (768px and below)
+========================== */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+ header .logo{
+    display: none;
+ }
+ 
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .hero-content p {
+        font-size: 1.3rem;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+        height: auto;
+        padding: 30px 0;
+    }
+
+    .fcard-box {
+        flex-direction: column;
+    }
+
+    .why-us {
+        grid-template-columns: 1fr;
+        height: auto;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .why-us img {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .collection {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .collection img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .drone-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .our-story,
+    .mission,
+    .vision {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .our-story img,
+    .mission img,
+    .vision img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ==========================
+   MOBILE (480px and below)
+========================== */
+/*@media (max-width: 480px) {
+
+    header .logo {
+       display: none;
+    }
+
+/*
+
+    header nav ul li {
+        padding: 5px;
+    } */
+
+    .hero-content {
+        margin-top: 100px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .button-hero {
+        flex-direction: column;
+    }
+
+    .features .card {
+        margin: 15px;
+        min-height: 250px;
+    }
+
+    .dronef img,
+    .cattt img,
+    .grid-card img,
+    .collection img,
+    .why-us img,
+    .our-story img,
+    .mission img,
+    .vision img {
+        width: 100%;
+        height: auto;
+    }
+
+    .drone-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team {
+        padding: 60px 20px;
+    }
+
+    .timeline {
+        padding: 60px 20px;
+    }
+
+    .contact {
+        padding: 60px 20px;
+    }
+
+    .contact-header h1 {
+        font-size: 2rem;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}*/
